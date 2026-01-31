@@ -1,0 +1,8 @@
+pandas
+numpy
+faiss-cpu
+sentence-transformers
+streamlit
+openai
+tqdm
+scikit-learn
